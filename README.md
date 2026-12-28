@@ -12,7 +12,7 @@
 
 ### 🧑‍💻 About me
 
-- 🚀 Former **Co-Founder & CTO** at **Dryvo**, an urban mobility startup incubated at UPTEC
+- 🚀 Former **CTO** at **Dryvo**, an urban mobility startup incubated at UPTEC
 - 📱 Creator of **Urbexplore**, an urban exploration platform with **15,000+ downloads**
 - 🛠️ I build mobile and web apps end to end: architecture, frontend, backend, databases and geospatial data
 - 🔐 Academic background in cybersecurity and networks; I run and manage my own Debian VPS
@@ -22,7 +22,7 @@
 
 | When | What |
 | --- | --- |
-| 2025 – 2026 | Co-Founder & CTO · **Dryvo** (UPTEC, Porto) |
+| 2025 – 2026 | CTO · **Dryvo** (UPTEC, Porto) |
 | 2025 | Full Stack Developer (intern → freelance) · **MITMYNID** |
 | 2025 – now | Founder · **Urbexplore** |
 | 2023 – 2025 | CTeSP in Cybersecurity, Networks and Information Systems · ESTG |
